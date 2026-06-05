@@ -1,0 +1,9 @@
+# Ignore large competitor PDF folders
+/webfx posts/
+/thriveinternetmaarketing/
+/np digital/
+/ignitevisibility/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
